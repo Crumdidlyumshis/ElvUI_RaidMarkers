@@ -1,6 +1,6 @@
 ## Interface: 30300
 ## Author: Lockslap
-## Title: |cff1784d1E|r|cffe5e3e3lvUI|r |cff1784d1R|r|cffe5e3e3aid|r |cff1784d1M|r|cffe5e3e3arkers|r
+## Title: |cff1784d1E|cff3399d1l|cff4daed1v|cff66c3d1U|cff80d8d1I|r |cffffffffRaid Markers|r
 ## Version: 4.24
 ## Notes: Adds a small raid marker bar below the minimap.
 ## RequiredDeps: ElvUI
